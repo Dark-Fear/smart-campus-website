@@ -1,0 +1,81 @@
+/* Smart Campus - Air University theme: blue and white */
+:root {
+  --navy: #0a2a5e;
+  --blue: #1553a6;
+  --sky: #8ab9f1;
+  --mist: #eef4fc;
+  --ink: #14233d;
+  --line: #d6e2f3;
+}
+body { font-family: "Source Sans 3", "Segoe UI", system-ui, sans-serif; color: var(--ink); background: #fff; }
+h1, h2, h3, .navbar-brand { font-family: "Merriweather", Georgia, serif; }
+a { color: var(--blue); }
+
+/* Top strip */
+.top-strip { background: var(--navy); color: #cfe0f7; font-size: .85rem; padding: .35rem 0; }
+
+/* Navbar */
+.site-nav { background: #fff; border-bottom: 3px solid var(--blue); }
+.site-nav .brand { display: flex; align-items: center; gap: .75rem; text-decoration: none; color: var(--navy); }
+.site-nav .brand img { height: 52px; width: auto; }
+.site-nav .brand .logo-fallback { display: none; width: 52px; height: 52px; border-radius: 50%; background: var(--navy);
+  color: #fff; align-items: center; justify-content: center; font-weight: 700; font-family: Merriweather, serif; }
+.site-nav .brand-text { line-height: 1.15; }
+.site-nav .brand-text strong { display: block; font-family: Merriweather, serif; font-size: 1.05rem; }
+.site-nav .brand-text small { color: var(--blue); }
+.site-nav .nav-link { color: var(--navy); font-weight: 600; padding: .9rem 1rem; border-bottom: 3px solid transparent; margin-bottom: -3px; }
+.site-nav .nav-link:hover { color: var(--blue); }
+.site-nav .nav-link.active { color: var(--blue); border-bottom-color: var(--blue); }
+
+/* Hero */
+.hero { background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%); color: #fff; padding: 5rem 0 4.5rem; position: relative; overflow: hidden; }
+.hero::after { content: ""; position: absolute; right: -8%; top: -30%; width: 55%; height: 160%;
+  background: repeating-linear-gradient(115deg, rgba(255,255,255,.07) 0 2px, transparent 2px 28px); pointer-events: none; }
+.hero .container { position: relative; z-index: 1; }
+.hero h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.15; max-width: 16ch; }
+.hero .lead { color: #d9e8fb; max-width: 48ch; }
+.hero-search { background: #fff; border-radius: .6rem; padding: 1.25rem; color: var(--ink); box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+.hero-search h2 { font-size: 1.1rem; color: var(--navy); }
+.btn-au { background: var(--blue); color: #fff; font-weight: 600; border: 0; }
+.btn-au:hover { background: var(--navy); color: #fff; }
+
+/* Facts strip */
+.facts { background: var(--mist); border-bottom: 1px solid var(--line); }
+.facts .fact { padding: 1.4rem 1rem; text-align: center; }
+.facts .fact strong { display: block; font-family: Merriweather, serif; font-size: 1.5rem; color: var(--navy); }
+.facts .fact span { color: #4a5d7c; }
+
+/* Cards */
+.section-title { color: var(--navy); position: relative; padding-bottom: .6rem; margin-bottom: 1.5rem; }
+.section-title::after { content: ""; position: absolute; left: 0; bottom: 0; width: 56px; height: 4px; background: var(--sky); }
+.feature-card { border: 1px solid var(--line); border-radius: .5rem; transition: transform .15s, box-shadow .15s; }
+.feature-card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(10,42,94,.14); }
+.feature-card .card-title { color: var(--navy); }
+.feature-card a { font-weight: 600; text-decoration: none; }
+
+/* Inner pages */
+main h1 { color: var(--navy); }
+.table thead { background: var(--navy); }
+
+/* Footer */
+.site-footer { background: var(--navy); color: #cfe0f7; padding: 2.5rem 0 1.5rem; margin-top: 4rem; }
+.site-footer h3 { font-size: 1rem; color: #fff; }
+.site-footer a { color: var(--sky); text-decoration: none; }
+.site-footer a:hover { color: #fff; }
+.site-footer .legal { border-top: 1px solid rgba(255,255,255,.18); margin-top: 1.5rem; padding-top: 1rem; font-size: .85rem; color: #9fb7d9; }
+main { min-height: 55vh; }
+@media (prefers-reduced-motion: reduce) { .feature-card { transition: none; } }
+
+/* Inner page header band */
+.page-head { background: var(--mist); border-bottom: 1px solid var(--line); padding: 2.5rem 0; }
+.page-head h1 { margin-bottom: .4rem; }
+.page-head p { color: #4a5d7c; }
+
+/* Notices */
+.notice-card { border: 1px solid var(--line); border-top: 4px solid var(--blue); }
+.filter-btn.active { background: var(--blue); border-color: var(--blue); color: #fff; }
+
+/* Contact and FAQ */
+.map-frame { border: 1px solid var(--line); border-radius: .5rem; overflow: hidden; }
+.accordion-button:not(.collapsed) { background: var(--mist); color: var(--navy); }
+.btn-outline-primary { --bs-btn-color: var(--blue); --bs-btn-border-color: var(--blue); --bs-btn-hover-bg: var(--blue); --bs-btn-hover-border-color: var(--blue); }
