@@ -1,22 +1,22 @@
-// Directory page: fictional campus offices with live search (Module 1)
+// Directory page: Air University Multan Campus offices with live search (Module 1)
 
 const offices = [
-  { name: "Admissions Office",        building: "Admin Block",       phone: "061-5000101", email: "admissions@campus.example" },
-  { name: "Registrar Office",         building: "Admin Block",       phone: "061-5000102", email: "registrar@campus.example" },
-  { name: "Examination Department",   building: "Admin Block",       phone: "061-5000103", email: "exams@campus.example" },
-  { name: "Accounts and Fee Office",  building: "Admin Block",       phone: "061-5000104", email: "accounts@campus.example" },
-  { name: "Central Library",          building: "Library Building",  phone: "061-5000110", email: "library@campus.example" },
-  { name: "IT Help Desk",             building: "Computer Block",    phone: "061-5000120", email: "ithelp@campus.example" },
-  { name: "Computer Science Department", building: "Computer Block", phone: "061-5000121", email: "cs@campus.example" },
-  { name: "Data Science Department",  building: "Computer Block",    phone: "061-5000122", email: "ds@campus.example" },
-  { name: "Business School Office",   building: "Management Block",  phone: "061-5000130", email: "business@campus.example" },
-  { name: "Student Affairs",          building: "Student Center",    phone: "061-5000140", email: "studentaffairs@campus.example" },
-  { name: "Career Services",          building: "Student Center",    phone: "061-5000141", email: "careers@campus.example" },
-  { name: "Transport Office",         building: "Main Gate",         phone: "061-5000150", email: "transport@campus.example" },
-  { name: "Medical Center",           building: "Health Block",      phone: "061-5000160", email: "medical@campus.example" },
-  { name: "Security Office",          building: "Main Gate",         phone: "061-5000170", email: "security@campus.example" },
-  { name: "Sports Department",        building: "Sports Complex",    phone: "061-5000180", email: "sports@campus.example" },
-  { name: "Cafeteria Management",     building: "Student Center",    phone: "061-5000190", email: "cafeteria@campus.example" }
+  { name: "Admissions Office", building: "Admin Block", phone: "061-4508500 (Ext. 520)", email: "admissions@aumc.edu.pk" },
+  { name: "Computer Science Department", building: "Computer Block", phone: "061-4508500 (Ext. 570)", email: "raheela.aslam@aumc.edu.pk" },
+  { name: "Business Administration Department", building: "Management Block", phone: "061-4508500 (Ext. 555)", email: "amaila.shafiq@aumc.edu.pk" },
+  { name: "Mathematics & Basic Sciences", building: "Academic Block", phone: "061-4508500 (Ext. 582)", email: "pa.hodmath@aumc.edu.pk" },
+  { name: "Main Campus Helpline & Reception", building: "Main Gate / Admin Block", phone: "061-4508500 / 0336-7943075", email: "admissions@aumc.edu.pk" },
+  { name: "Registrar Office [Sample]", building: "Admin Block", phone: "061-4508500 (Ext. 510)", email: "registrar.sample@aumc.edu.pk" },
+  { name: "Examination Department [Sample]", building: "Admin Block", phone: "061-4508500 (Ext. 530)", email: "exams.sample@aumc.edu.pk" },
+  { name: "Accounts and Fee Office [Sample]", building: "Admin Block", phone: "061-4508500 (Ext. 515)", email: "accounts.sample@aumc.edu.pk" },
+  { name: "Central Library [Sample]", building: "Library Building", phone: "061-4508500 (Ext. 540)", email: "library.sample@aumc.edu.pk" },
+  { name: "IT Help Desk [Sample]", building: "Computer Block", phone: "061-4508500 (Ext. 575)", email: "ithelp.sample@aumc.edu.pk" },
+  { name: "Data Science Lab & Advising [Sample]", building: "Computer Block", phone: "061-4508500 (Ext. 572)", email: "ds.sample@aumc.edu.pk" },
+  { name: "Student Affairs [Sample]", building: "Student Center", phone: "061-4508500 (Ext. 560)", email: "studentaffairs.sample@aumc.edu.pk" },
+  { name: "Career Services [Sample]", building: "Student Center", phone: "061-4508500 (Ext. 565)", email: "careers.sample@aumc.edu.pk" },
+  { name: "Transport Office [Sample]", building: "Main Gate", phone: "0336-7943075", email: "transport.sample@aumc.edu.pk" },
+  { name: "Medical Center [Sample]", building: "Health Block", phone: "061-4508500 (Ext. 588)", email: "medical.sample@aumc.edu.pk" },
+  { name: "Security & Sports Desk [Sample]", building: "Main Gate", phone: "061-4508500 (Ext. 592)", email: "security.sample@aumc.edu.pk" }
 ];
 
 const tableBody = document.getElementById("directoryBody");
@@ -33,7 +33,7 @@ function showOffices(list) {
     row.innerHTML =
       "<td>" + office.name + "</td>" +
       "<td>" + office.building + "</td>" +
-      '<td><a href="tel:' + office.phone + '">' + office.phone + "</a></td>" +
+      '<td><a href="tel:' + office.phone.split("/")[0].replace(/[^0-9+]/g, "") + '">' + office.phone + "</a></td>" +
       '<td><a href="mailto:' + office.email + '">' + office.email + "</a></td>";
     tableBody.appendChild(row);
   });
