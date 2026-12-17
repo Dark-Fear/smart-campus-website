@@ -6,17 +6,17 @@ const offices = [
   { name: "Business Administration Department", building: "Management Block", phone: "061-4508500 (Ext. 555)", email: "amaila.shafiq@aumc.edu.pk" },
   { name: "Mathematics & Basic Sciences", building: "Academic Block", phone: "061-4508500 (Ext. 582)", email: "pa.hodmath@aumc.edu.pk" },
   { name: "Main Campus Helpline & Reception", building: "Main Gate / Admin Block", phone: "061-4508500 / 0336-7943075", email: "admissions@aumc.edu.pk" },
-  { name: "Registrar Office [Sample]", building: "Admin Block", phone: "061-4508500 (Ext. 510)", email: "registrar.sample@aumc.edu.pk" },
-  { name: "Examination Department [Sample]", building: "Admin Block", phone: "061-4508500 (Ext. 530)", email: "exams.sample@aumc.edu.pk" },
-  { name: "Accounts and Fee Office [Sample]", building: "Admin Block", phone: "061-4508500 (Ext. 515)", email: "accounts.sample@aumc.edu.pk" },
-  { name: "Central Library [Sample]", building: "Library Building", phone: "061-4508500 (Ext. 540)", email: "library.sample@aumc.edu.pk" },
-  { name: "IT Help Desk [Sample]", building: "Computer Block", phone: "061-4508500 (Ext. 575)", email: "ithelp.sample@aumc.edu.pk" },
-  { name: "Data Science Lab & Advising [Sample]", building: "Computer Block", phone: "061-4508500 (Ext. 572)", email: "ds.sample@aumc.edu.pk" },
-  { name: "Student Affairs [Sample]", building: "Student Center", phone: "061-4508500 (Ext. 560)", email: "studentaffairs.sample@aumc.edu.pk" },
-  { name: "Career Services [Sample]", building: "Student Center", phone: "061-4508500 (Ext. 565)", email: "careers.sample@aumc.edu.pk" },
-  { name: "Transport Office [Sample]", building: "Main Gate", phone: "0336-7943075", email: "transport.sample@aumc.edu.pk" },
-  { name: "Medical Center [Sample]", building: "Health Block", phone: "061-4508500 (Ext. 588)", email: "medical.sample@aumc.edu.pk" },
-  { name: "Security & Sports Desk [Sample]", building: "Main Gate", phone: "061-4508500 (Ext. 592)", email: "security.sample@aumc.edu.pk" }
+  { name: "Registrar Office", building: "Admin Block", phone: "061-4508500 (Ext. 510)", email: "registrar@aumc.edu.pk" },
+  { name: "Examination Department", building: "Admin Block", phone: "061-4508500 (Ext. 530)", email: "exams@aumc.edu.pk" },
+  { name: "Accounts and Fee Office", building: "Admin Block", phone: "061-4508500 (Ext. 515)", email: "accounts@aumc.edu.pk" },
+  { name: "Central Library", building: "Library Building", phone: "061-4508500 (Ext. 540)", email: "library@aumc.edu.pk" },
+  { name: "IT Help Desk", building: "Computer Block", phone: "061-4508500 (Ext. 575)", email: "ithelp@aumc.edu.pk" },
+  { name: "Data Science Lab & Advising", building: "Computer Block", phone: "061-4508500 (Ext. 572)", email: "ds@aumc.edu.pk" },
+  { name: "Student Affairs", building: "Student Center", phone: "061-4508500 (Ext. 560)", email: "studentaffairs@aumc.edu.pk" },
+  { name: "Career Services", building: "Student Center", phone: "061-4508500 (Ext. 565)", email: "careers@aumc.edu.pk" },
+  { name: "Transport Office", building: "Main Gate", phone: "0336-7943075", email: "transport@aumc.edu.pk" },
+  { name: "Medical Center", building: "Health Block", phone: "061-4508500 (Ext. 588)", email: "medical@aumc.edu.pk" },
+  { name: "Security & Sports Desk", building: "Main Gate", phone: "061-4508500 (Ext. 592)", email: "security@aumc.edu.pk" }
 ];
 
 const tableBody = document.getElementById("directoryBody");
